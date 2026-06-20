@@ -92,11 +92,11 @@ export function WhyFair() {
               <span className="font-semibold text-foreground">2 prévias no mês pra cada integrante</span>{" "}
               (10 no total). São{" "}
               <span className="font-semibold text-foreground">70 vídeos por mês</span>.
-              Dividindo o pacote por isso, cada vídeo sai por menos de um lanche — e isso{" "}
+              Dividindo o pacote por isso, o valor de cada vídeo fica bem abaixo do mercado — e isso{" "}
               <span className="text-foreground">
                 sem nem contar o site e a identidade visual
               </span>
-              , que entram de brinde.
+              , que já entram inclusos.
             </p>
           </div>
 
