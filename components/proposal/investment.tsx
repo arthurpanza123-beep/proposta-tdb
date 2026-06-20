@@ -1,11 +1,12 @@
 import { Check } from "lucide-react"
+import { Reveal } from "./reveal"
 
 const includes = [
   "2 a 4 vídeos postados por dia",
   "Site oficial completo do projeto",
   "Identidade visual do zero",
   "Gestão total do Instagram",
-  "5 vídeos de prévia no YouTube",
+  "Sempre disponível pra prévias no YouTube",
   "Produção e edição contínua",
 ]
 
@@ -21,17 +22,17 @@ export function Investment() {
   return (
     <section id="investimento" className="relative border-t border-border bg-background py-24 noise">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <div className="mb-14 max-w-2xl">
+        <Reveal className="mb-14 max-w-2xl">
           <p className="mb-4 flex items-center gap-3 font-heading text-xs uppercase tracking-[0.35em] text-accent">
             <span className="h-px w-10 bg-accent" />
             Investimento
           </p>
           <h2 className="font-marker text-4xl leading-tight text-foreground text-balance md:text-6xl">
-            Muito trabalho. Preço de quebrada.
+            Uma operação completa por um valor que cabe.
           </h2>
-        </div>
+        </Reveal>
 
-        <div className="grid gap-px overflow-hidden border border-border bg-border lg:grid-cols-[1.4fr_1fr]">
+        <Reveal className="grid gap-px overflow-hidden border border-border bg-border lg:grid-cols-[1.4fr_1fr]">
           {/* Preço principal */}
           <div className="flex flex-col justify-between gap-8 bg-card p-8 md:p-10">
             <div>
@@ -66,15 +67,12 @@ export function Investment() {
               ))}
             </ul>
 
-            <a
-              href="https://wa.me/5511999999999?text=Fala!%20Quero%20fechar%20a%20proposta%20da%20TDB."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex w-full items-center justify-center gap-3 bg-foreground px-7 py-4 font-heading text-sm uppercase tracking-widest text-background transition-colors hover:bg-accent sm:w-auto"
-            >
-              Fechar a proposta
-              <span className="transition-transform group-hover:translate-x-1">→</span>
-            </a>
+            <div className="flex items-center gap-3 border-l-2 border-accent pl-4">
+              <span className="font-sans text-sm leading-relaxed text-muted-foreground">
+                Topando, eu já começo a montar a identidade visual e a rotina de
+                conteúdo da TDB.
+              </span>
+            </div>
           </div>
 
           {/* Comparativo de valor */}
@@ -100,12 +98,12 @@ export function Investment() {
                 R$ 5.500+
               </p>
               <p className="mt-3 font-sans text-sm leading-relaxed text-foreground">
-                Vocês pagam <span className="text-accent">R$ 1.750</span> porque eu acredito
-                no projeto e quero crescer junto com a TDB.
+                Tudo isso entregue por{" "}
+                <span className="text-accent">R$ 1.750</span> no projeto inteiro.
               </p>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

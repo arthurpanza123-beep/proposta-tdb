@@ -1,3 +1,5 @@
+import { Reveal } from "./reveal"
+
 const slots = [
   { time: "12:00", label: "Almoço", desc: "Pico do meio-dia, todo mundo no celular." },
   { time: "16:00", label: "Tarde", desc: "Segunda janela de alcance do dia." },
@@ -10,7 +12,7 @@ export function Schedule() {
     <section id="rotina" className="relative border-t border-border bg-secondary/40 py-24 noise">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:items-end">
-          <div>
+          <Reveal>
             <p className="mb-4 flex items-center gap-3 font-heading text-xs uppercase tracking-[0.35em] text-accent">
               <span className="h-px w-10 bg-accent" />
               Rotina de postagem
@@ -43,17 +45,23 @@ export function Schedule() {
                 </p>
               </div>
             </div>
-          </div>
+          </Reveal>
 
           <div className="grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2">
-            {slots.map((slot) => (
-              <div key={slot.time} className="bg-card p-7">
-                <p className="font-marker text-5xl text-foreground">{slot.time}</p>
+            {slots.map((slot, i) => (
+              <Reveal
+                key={slot.time}
+                delay={i * 90}
+                className="group bg-card p-7 transition-colors duration-300 hover:bg-secondary"
+              >
+                <p className="font-marker text-5xl text-foreground transition-colors duration-300 group-hover:text-accent">
+                  {slot.time}
+                </p>
                 <p className="mt-3 font-heading text-sm uppercase tracking-widest text-accent">
                   {slot.label}
                 </p>
                 <p className="mt-1 font-sans text-sm text-muted-foreground">{slot.desc}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

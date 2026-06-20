@@ -1,4 +1,5 @@
 import { Video, Globe, Palette, AtSign, Play, Clapperboard } from "lucide-react"
+import { Reveal } from "./reveal"
 
 const items = [
   {
@@ -27,9 +28,9 @@ const items = [
   },
   {
     icon: Play,
-    title: "Vídeos de prévia no YouTube",
-    desc: "Vídeos individuais de prévia pros 5 integrantes. Cada um com seu material pra divulgar o trabalho e crescer a base de fãs.",
-    tag: "5 prévias",
+    title: "Prévias no YouTube",
+    desc: "Sempre disponível pra produzir as prévias de YouTube do projeto. Material pronto pra divulgar os lançamentos e crescer a base de fãs.",
+    tag: "Sempre disponível",
   },
   {
     icon: Clapperboard,
@@ -43,7 +44,7 @@ export function Deliverables() {
   return (
     <section id="entregas" className="relative border-t border-border bg-background py-24 noise">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <div className="mb-14 max-w-2xl">
+        <Reveal className="mb-14 max-w-2xl">
           <p className="mb-4 flex items-center gap-3 font-heading text-xs uppercase tracking-[0.35em] text-accent">
             <span className="h-px w-10 bg-accent" />
             O que tá incluso
@@ -55,16 +56,20 @@ export function Deliverables() {
             Tudo isso aqui embaixo entra no pacote. É trabalho todo dia, em várias
             frentes ao mesmo tempo, pra TDB parar de parecer amadora e virar marca.
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item) => (
-            <div
+          {items.map((item, i) => (
+            <Reveal
               key={item.title}
-              className="group relative flex flex-col gap-4 bg-card p-7 transition-colors hover:bg-secondary"
+              delay={(i % 3) * 90}
+              className="group relative flex flex-col gap-4 bg-card p-7 transition-colors duration-300 hover:bg-secondary"
             >
               <div className="flex items-center justify-between">
-                <item.icon className="h-7 w-7 text-foreground" strokeWidth={1.5} />
+                <item.icon
+                  className="h-7 w-7 text-foreground transition-transform duration-300 group-hover:scale-110 group-hover:text-accent"
+                  strokeWidth={1.5}
+                />
                 <span className="font-heading text-[10px] uppercase tracking-widest text-accent">
                   {item.tag}
                 </span>
@@ -75,7 +80,7 @@ export function Deliverables() {
               <p className="font-sans text-sm leading-relaxed text-muted-foreground">
                 {item.desc}
               </p>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>
