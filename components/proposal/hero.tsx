@@ -30,7 +30,7 @@ export function Hero() {
 
         <p className="mt-8 max-w-xl font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
           Uma operação completa de conteúdo e identidade visual pra transformar a{" "}
-          <Logo className="text-lg align-middle" /> de projeto de quebrada em marca
+          <Logo className="h-6 align-middle" /> de projeto de quebrada em marca
           de verdade. Som, imagem e presença digital — tudo na mesma linguagem.
         </p>
 

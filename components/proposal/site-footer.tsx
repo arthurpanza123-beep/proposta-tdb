@@ -29,7 +29,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 sm:flex-row sm:items-center">
-          <Logo className="text-2xl" />
+          <Logo className="h-10" />
           <p className="font-heading text-xs uppercase tracking-widest text-muted-foreground">
             Proposta comercial · Turma do Bairro · 2026
           </p>

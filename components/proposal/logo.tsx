@@ -2,14 +2,10 @@ import { cn } from "@/lib/utils"
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <span
-      className={cn(
-        "font-marker leading-none tracking-tight text-foreground select-none",
-        className,
-      )}
-      aria-label="TDB — Turma do Bairro"
-    >
-      TDB
-    </span>
+    <img
+      src="/images/tdb-logo.png"
+      alt="TDB — Turma do Bairro"
+      className={cn("inline-block w-auto select-none", className)}
+    />
   )
 }
