@@ -14,10 +14,6 @@ export function WhyFair() {
             Por que esse preço
             <br />é justo?
           </h2>
-          <p className="mt-6 max-w-2xl font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
-            Não é favor nem é caro. É conta de cabeça fria. Olha o que cada um gastaria
-            contratando isso separado — e o que paga fechando comigo na fidelização.
-          </p>
         </Reveal>
 
         {/* Comparativo */}
@@ -92,10 +88,13 @@ export function WhyFair() {
             <p className="mt-4 font-sans text-base leading-relaxed text-muted-foreground md:text-lg">
               Só de Reels e TikToks são no mínimo{" "}
               <span className="font-semibold text-foreground">60 vídeos por mês</span>{" "}
-              (2 a 4 por dia). Dividindo o pacote por isso, cada vídeo sai por menos de
-              um lanche — e isso{" "}
+              (2 a 4 por dia), mais{" "}
+              <span className="font-semibold text-foreground">2 prévias no mês pra cada integrante</span>{" "}
+              (10 no total). São{" "}
+              <span className="font-semibold text-foreground">70 vídeos por mês</span>.
+              Dividindo o pacote por isso, cada vídeo sai por menos de um lanche — e isso{" "}
               <span className="text-foreground">
-                sem nem contar o site, a identidade visual e as prévias do YouTube
+                sem nem contar o site e a identidade visual
               </span>
               , que entram de brinde.
             </p>
@@ -106,7 +105,7 @@ export function WhyFair() {
               Custo por vídeo
             </span>
             <p className="font-marker text-6xl leading-none text-accent md:text-7xl">
-              R$ 29
+              R$ 25
             </p>
             <span className="font-heading text-xs uppercase tracking-widest text-muted-foreground">
               editor avulso cobra R$ 50 a R$ 80

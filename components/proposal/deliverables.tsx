@@ -1,4 +1,4 @@
-import { Video, Globe, Palette, AtSign, Play, Clapperboard } from "lucide-react"
+import { Video, Globe, Palette, AtSign, Play, Clapperboard, CalendarDays } from "lucide-react"
 import { Reveal } from "./reveal"
 
 const items = [
@@ -37,6 +37,12 @@ const items = [
     title: "Produção e edição contínua",
     desc: "Tô disponível pra rodar as gravações, organizar o material e manter tudo girando sem você precisar se preocupar com nada.",
     tag: "Sempre on",
+  },
+  {
+    icon: CalendarDays,
+    title: "Calendário e relatório de conteúdo",
+    desc: "Vocês recebem um calendário mostrando o que foi postado no dia, o que vai entrar em seguida e o engajamento das redes. Tudo organizado e transparente.",
+    tag: "Acompanhamento",
   },
 ]
 
